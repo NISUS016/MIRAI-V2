@@ -143,7 +143,7 @@ def main():
     
     WIDTH, HEIGHT = 900, 700
     screen = pygame.display.set_mode((WIDTH, HEIGHT), pygame.RESIZABLE | pygame.DOUBLEBUF | pygame.HWSURFACE)
-    pygame.display.set_caption("Mirai AI Avatar V1")
+    pygame.display.set_caption("Mirai AI Avatar V2")
     clock = pygame.time.Clock()
     
     orb = MiraiOrb()

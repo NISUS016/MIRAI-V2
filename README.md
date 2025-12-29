@@ -1,4 +1,4 @@
-# Mirai AI Avatar V1
+# Mirai AI Avatar V2 (Web Pivot)
 
 Mirai is a real-time, interactive AI avatar designed to provide a visually engaging conversational experience. It combines local LLM intelligence with high-quality text-to-speech and a reactive visual interface.
 

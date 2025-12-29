@@ -5,7 +5,7 @@ TASK: Phase 9 Overhaul - Resizable High-Fidelity UI
    - Implement a 'Relative Layout' system. Do NOT use fixed coordinates (e.g., 400, 300). Use 'screen.get_width() * 0.5' for the orb position.
    - Handle the 'VIDEORESIZE' event to update the drawing surfaces and coordinate constants in real-time.
 
-2. THE "MIRAI V1" GRADIENT ORB (Visual Depth):
+2. THE "MIRAI V2" GRADIENT ORB (Visual Depth):
    - STOP using concentric circles. Instead, create a 'GlowSurface' using a radial gradient with an alpha channel (RGBA).
    - CORE: A solid-colored cyan sphere (#00f2ff).
    - OUTER GLOW: Apply an Additive Blending mode ('BLEND_RGB_ADD') to a secondary surface that mimics a 'Bloom' effect.
